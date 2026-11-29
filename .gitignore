@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.pytest_cache/
+.DS_Store
+Thumbs.db
+financial_model/data/raw/
+runs/

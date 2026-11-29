@@ -1,0 +1,948 @@
+{
+  "prepared_date": "2026-11-26",
+  "hashes_match": {
+    "model_fed_aligned_quarterly.csv": true,
+    "fed_macro_historical.csv": true,
+    "fed_macro_baseline.csv": true,
+    "fed_macro_adverse.csv": true,
+    "fed_jpm_validation_targets.csv": true
+  },
+  "checks": [
+    {
+      "check": "Portfolio loan balances sum to retained loans",
+      "passed": true,
+      "max_absolute_error": 2.2737367544323206e-13
+    },
+    {
+      "check": "baseline: independent ppnr",
+      "passed": true,
+      "max_absolute_error": 3.552713678800501e-15
+    },
+    {
+      "check": "baseline: independent net_charge_offs",
+      "passed": true,
+      "max_absolute_error": 4.440892098500626e-16
+    },
+    {
+      "check": "baseline: independent ending_allowance",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "baseline: independent provisions",
+      "passed": true,
+      "max_absolute_error": 4.440892098500626e-16
+    },
+    {
+      "check": "baseline: independent tax",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "baseline: independent ending_cet1",
+      "passed": true,
+      "max_absolute_error": 1.1368683772161603e-13
+    },
+    {
+      "check": "baseline: independent cet1_ratio",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "check": "baseline: summary minimum",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "adverse: independent ppnr",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "adverse: independent net_charge_offs",
+      "passed": true,
+      "max_absolute_error": 8.881784197001252e-16
+    },
+    {
+      "check": "adverse: independent ending_allowance",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "adverse: independent provisions",
+      "passed": true,
+      "max_absolute_error": 4.440892098500626e-16
+    },
+    {
+      "check": "adverse: independent tax",
+      "passed": true,
+      "max_absolute_error": 4.440892098500626e-16
+    },
+    {
+      "check": "adverse: independent ending_cet1",
+      "passed": true,
+      "max_absolute_error": 1.1368683772161603e-13
+    },
+    {
+      "check": "adverse: independent cet1_ratio",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "check": "adverse: summary minimum",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "double_adverse: independent ppnr",
+      "passed": true,
+      "max_absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "check": "double_adverse: independent net_charge_offs",
+      "passed": true,
+      "max_absolute_error": 8.881784197001252e-16
+    },
+    {
+      "check": "double_adverse: independent ending_allowance",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "double_adverse: independent provisions",
+      "passed": true,
+      "max_absolute_error": 4.440892098500626e-16
+    },
+    {
+      "check": "double_adverse: independent tax",
+      "passed": true,
+      "max_absolute_error": 4.440892098500626e-16
+    },
+    {
+      "check": "double_adverse: independent ending_cet1",
+      "passed": true,
+      "max_absolute_error": 1.1368683772161603e-13
+    },
+    {
+      "check": "double_adverse: independent cet1_ratio",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "check": "double_adverse: summary minimum",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "card: independently predicted holdout",
+      "passed": true,
+      "max_absolute_error": 6.938893903907228e-17
+    },
+    {
+      "check": "card: actual holdout",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "card: holdout RMSE",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "card: mean benchmark",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "consumer_ex_card: independently predicted holdout",
+      "passed": true,
+      "max_absolute_error": 9.86623976961809e-17
+    },
+    {
+      "check": "consumer_ex_card: actual holdout",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "consumer_ex_card: holdout RMSE",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "consumer_ex_card: mean benchmark",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "wholesale: independently predicted holdout",
+      "passed": true,
+      "max_absolute_error": 6.537739100087592e-17
+    },
+    {
+      "check": "wholesale: actual holdout",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "wholesale: holdout RMSE",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "wholesale: mean benchmark",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "ppnr: independently predicted holdout",
+      "passed": true,
+      "max_absolute_error": 9.540979117872439e-17
+    },
+    {
+      "check": "ppnr: actual holdout",
+      "passed": true,
+      "max_absolute_error": 9.71445146547012e-17
+    },
+    {
+      "check": "ppnr: holdout RMSE",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "ppnr: mean benchmark",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "Fed pretax comparison reconciles within published rounding",
+      "passed": true,
+      "max_absolute_error": 0.09999999999999432
+    },
+    {
+      "check": "Sensitivity 0: independently recomputed minimum",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17
+    },
+    {
+      "check": "Sensitivity 1: independently recomputed minimum",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17
+    },
+    {
+      "check": "Sensitivity 2: independently recomputed minimum",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "check": "Sensitivity 3: independently recomputed minimum",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "check": "Sensitivity 4: independently recomputed minimum",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "check": "Sensitivity 5: independently recomputed minimum",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "check": "Sensitivity 6: independently recomputed minimum",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "Sensitivity 7: independently recomputed minimum",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "Sensitivity 8: independently recomputed minimum",
+      "passed": true,
+      "max_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "check": "Sensitivity 9: independently recomputed minimum",
+      "passed": true,
+      "max_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "check": "Sensitivity 10: independently recomputed minimum",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17
+    },
+    {
+      "check": "Sensitivity 11: independently recomputed minimum",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17
+    }
+  ],
+  "start": {
+    "cet1_capital_usd_bn": 288.469,
+    "rwa_standardized_usd_bn": 1981.692,
+    "loan_allowance_close_usd_bn": 25.765,
+    "total_avg_retained_loans_usd_bn": 1383.123
+  },
+  "scenarios": [
+    {
+      "scenario": "baseline",
+      "starting_cet1_pct": 14.556702050570925,
+      "projected_minimum_pct": 15.173849533851289,
+      "minimum_including_start_pct": 14.556702050570927,
+      "terminal_cet1_pct": 20.06617464227844,
+      "total_nco": 20.008148806593244,
+      "total_ppnr": 165.5825189293405,
+      "provisions": 20.008148806593248,
+      "pretax": 145.57437012274724,
+      "tax": 36.39359253068681,
+      "ending_capital": 397.64977759206045,
+      "reserve_increase": 0.0
+    },
+    {
+      "scenario": "adverse",
+      "starting_cet1_pct": 14.556702050570925,
+      "projected_minimum_pct": 15.165340943790213,
+      "minimum_including_start_pct": 14.556702050570927,
+      "terminal_cet1_pct": 19.287991907466807,
+      "total_nco": 28.462449083311835,
+      "total_ppnr": 153.47523920453466,
+      "provisions": 28.462449083311842,
+      "pretax": 125.01279012122282,
+      "tax": 31.253197530305705,
+      "ending_capital": 382.2285925909171,
+      "reserve_increase": 0.0
+    },
+    {
+      "scenario": "double_adverse",
+      "starting_cet1_pct": 14.556702050570925,
+      "projected_minimum_pct": 15.157289337589766,
+      "minimum_including_start_pct": 14.556702050570927,
+      "terminal_cet1_pct": 18.52555368323918,
+      "total_nco": 36.50073908445386,
+      "total_ppnr": 141.36795947972882,
+      "provisions": 36.500739084453855,
+      "pretax": 104.86722039527497,
+      "tax": 26.216805098818742,
+      "ending_capital": 367.1194152964562,
+      "reserve_increase": 0.0
+    }
+  ],
+  "capital_paths": [
+    {
+      "scenario": "baseline",
+      "quarter": "2025Q4",
+      "cet1_pct": 14.556702050570925,
+      "capital": 288.469,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "baseline",
+      "quarter": "2026Q1",
+      "cet1_pct": 15.173849533851289,
+      "capital": 300.69896230436825,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "baseline",
+      "quarter": "2026Q2",
+      "cet1_pct": 15.786647704903237,
+      "capital": 312.84273463625107,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "baseline",
+      "quarter": "2026Q3",
+      "cet1_pct": 16.400227183870538,
+      "capital": 325.0019900845877,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "baseline",
+      "quarter": "2026Q4",
+      "cet1_pct": 17.013259075731664,
+      "capital": 337.1503940430483,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "baseline",
+      "quarter": "2027Q1",
+      "cet1_pct": 17.62439015279779,
+      "capital": 349.2611297067816,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "baseline",
+      "quarter": "2027Q2",
+      "cet1_pct": 18.23528590901285,
+      "capital": 361.36720203603494,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "baseline",
+      "quarter": "2027Q3",
+      "cet1_pct": 18.84542229493888,
+      "capital": 373.45822598502025,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "baseline",
+      "quarter": "2027Q4",
+      "cet1_pct": 19.456036434844084,
+      "capital": 385.5587175463904,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "baseline",
+      "quarter": "2028Q1",
+      "cet1_pct": 20.06617464227844,
+      "capital": 397.64977759206045,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "adverse",
+      "quarter": "2025Q4",
+      "cet1_pct": 14.556702050570925,
+      "capital": 288.469,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "adverse",
+      "quarter": "2026Q1",
+      "cet1_pct": 15.165340943790213,
+      "capital": 300.5303482558151,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "adverse",
+      "quarter": "2026Q2",
+      "cet1_pct": 15.729321681869616,
+      "capital": 311.7067094238756,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "adverse",
+      "quarter": "2026Q3",
+      "cet1_pct": 16.227674287532764,
+      "capital": 321.5825231420938,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "adverse",
+      "quarter": "2026Q4",
+      "cet1_pct": 16.71702583930071,
+      "capital": 331.27996369535504,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "adverse",
+      "quarter": "2027Q1",
+      "cet1_pct": 17.225188116186505,
+      "capital": 341.3501748834187,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "adverse",
+      "quarter": "2027Q2",
+      "cet1_pct": 17.734005645296534,
+      "capital": 351.4333711523898,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "adverse",
+      "quarter": "2027Q3",
+      "cet1_pct": 18.245256088343943,
+      "capital": 361.5647802822249,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "adverse",
+      "quarter": "2027Q4",
+      "cet1_pct": 18.760832757637267,
+      "capital": 371.7819218914771,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "adverse",
+      "quarter": "2028Q1",
+      "cet1_pct": 19.287991907466807,
+      "capital": 382.2285925909171,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "double_adverse",
+      "quarter": "2025Q4",
+      "cet1_pct": 14.556702050570925,
+      "capital": 288.469,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "double_adverse",
+      "quarter": "2026Q1",
+      "cet1_pct": 15.157289337589766,
+      "capital": 300.3707902198694,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "double_adverse",
+      "quarter": "2026Q2",
+      "cet1_pct": 15.672933015738819,
+      "capital": 310.5892597382549,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "double_adverse",
+      "quarter": "2026Q3",
+      "cet1_pct": 16.059737190356014,
+      "capital": 318.25452712230987,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "double_adverse",
+      "quarter": "2026Q4",
+      "cet1_pct": 16.429275538983788,
+      "capital": 325.5776390139986,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "double_adverse",
+      "quarter": "2027Q1",
+      "cet1_pct": 16.83590750313287,
+      "capital": 333.6358321169838,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "double_adverse",
+      "quarter": "2027Q2",
+      "cet1_pct": 17.244155953850925,
+      "capital": 341.72605900498746,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "double_adverse",
+      "quarter": "2027Q3",
+      "cet1_pct": 17.658011560710097,
+      "capital": 349.92740245766714,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "double_adverse",
+      "quarter": "2027Q4",
+      "cet1_pct": 18.08009590740954,
+      "capital": 358.2918141894623,
+      "rwa": 1981.692
+    },
+    {
+      "scenario": "double_adverse",
+      "quarter": "2028Q1",
+      "cet1_pct": 18.52555368323918,
+      "capital": 367.1194152964562,
+      "rwa": 1981.692
+    }
+  ],
+  "portfolios": [
+    {
+      "scenario": "baseline",
+      "portfolio": "card",
+      "exposure": 239.356,
+      "nco": 16.939525198939705
+    },
+    {
+      "scenario": "baseline",
+      "portfolio": "consumer_ex_card",
+      "exposure": 368.485,
+      "nco": 1.5968541189008296
+    },
+    {
+      "scenario": "baseline",
+      "portfolio": "wholesale",
+      "exposure": 775.282,
+      "nco": 1.4717694887527135
+    },
+    {
+      "scenario": "adverse",
+      "portfolio": "card",
+      "exposure": 239.356,
+      "nco": 23.816222812611517
+    },
+    {
+      "scenario": "adverse",
+      "portfolio": "consumer_ex_card",
+      "exposure": 368.485,
+      "nco": 2.50787581513844
+    },
+    {
+      "scenario": "adverse",
+      "portfolio": "wholesale",
+      "exposure": 775.282,
+      "nco": 2.1383504555618833
+    },
+    {
+      "scenario": "double_adverse",
+      "portfolio": "card",
+      "exposure": 239.356,
+      "nco": 30.337371344260237
+    },
+    {
+      "scenario": "double_adverse",
+      "portfolio": "consumer_ex_card",
+      "exposure": 368.485,
+      "nco": 3.3899748585825784
+    },
+    {
+      "scenario": "double_adverse",
+      "portfolio": "wholesale",
+      "exposure": 775.282,
+      "nco": 2.7733928816110454
+    }
+  ],
+  "validation": [
+    {
+      "target": "card",
+      "lag": 2,
+      "alpha": 0.1,
+      "rmse_pp": 0.5379384285041389,
+      "benchmark_rmse_pp": 0.7571492587330463,
+      "relative_rmse_change_pct": -28.952129015581097
+    },
+    {
+      "target": "consumer_ex_card",
+      "lag": 0,
+      "alpha": 100.0,
+      "rmse_pp": 0.042484090500033045,
+      "benchmark_rmse_pp": 0.03144340153354901,
+      "relative_rmse_change_pct": 35.11289627715372
+    },
+    {
+      "target": "wholesale",
+      "lag": 0,
+      "alpha": 100.0,
+      "rmse_pp": 0.14309244142221636,
+      "benchmark_rmse_pp": 0.1357672640955838,
+      "relative_rmse_change_pct": 5.395392899333551
+    },
+    {
+      "target": "ppnr",
+      "lag": 1,
+      "alpha": 100.0,
+      "rmse_pp": 0.4374095014468331,
+      "benchmark_rmse_pp": 0.4400077318643032,
+      "relative_rmse_change_pct": -0.5904965366088977
+    }
+  ],
+  "adverse_bridge": [
+    {
+      "period": "2026Q1",
+      "opening_cet1": 288.469,
+      "ppnr": 18.463048518099267,
+      "net_charge_offs": 2.3812508436791084,
+      "ending_allowance": 25.765,
+      "provisions": 2.3812508436791084,
+      "other_pretax_losses": 0.0,
+      "pretax_income": 16.08179767442016,
+      "tax": 4.02044941860504,
+      "distributions": 0.0,
+      "retained_income": 12.06134825581512,
+      "aoci_change": 0.0,
+      "regulatory_deductions": 0.0,
+      "ending_cet1": 300.5303482558151,
+      "rwa": 1981.692,
+      "cet1_ratio": 0.1516534094379021,
+      "headroom": 0.0516534094379021,
+      "card_nco": 1.8223418676498333,
+      "consumer_ex_card_nco": 0.2960512947897831,
+      "wholesale_nco": 0.2628576812394916
+    },
+    {
+      "period": "2026Q2",
+      "opening_cet1": 300.5303482558151,
+      "ppnr": 17.37810043338469,
+      "net_charge_offs": 2.4762855426373847,
+      "ending_allowance": 25.765,
+      "provisions": 2.4762855426373847,
+      "other_pretax_losses": 0.0,
+      "pretax_income": 14.901814890747309,
+      "tax": 3.7254537226868263,
+      "distributions": 0.0,
+      "retained_income": 11.17636116806048,
+      "aoci_change": 0.0,
+      "regulatory_deductions": 0.0,
+      "ending_cet1": 311.7067094238756,
+      "rwa": 1981.692,
+      "cet1_ratio": 0.1572932168186961,
+      "headroom": 0.0572932168186961,
+      "card_nco": 1.8949621357987332,
+      "consumer_ex_card_nco": 0.3127427395165087,
+      "wholesale_nco": 0.2685806673221426
+    },
+    {
+      "period": "2026Q3",
+      "opening_cet1": 311.7067094238756,
+      "ppnr": 16.91704403891461,
+      "net_charge_offs": 3.749292414623621,
+      "ending_allowance": 25.765,
+      "provisions": 3.749292414623621,
+      "other_pretax_losses": 0.0,
+      "pretax_income": 13.16775162429099,
+      "tax": 3.2919379060727474,
+      "distributions": 0.0,
+      "retained_income": 9.875813718218245,
+      "aoci_change": 0.0,
+      "regulatory_deductions": 0.0,
+      "ending_cet1": 321.58252314209386,
+      "rwa": 1981.692,
+      "cet1_ratio": 0.1622767428753276,
+      "headroom": 0.0622767428753276,
+      "card_nco": 3.2278821857106315,
+      "consumer_ex_card_nco": 0.2824952882609674,
+      "wholesale_nco": 0.2389149406520215
+    },
+    {
+      "period": "2026Q4",
+      "opening_cet1": 321.58252314209386,
+      "ppnr": 16.73400945981958,
+      "net_charge_offs": 3.804088722137962,
+      "ending_allowance": 25.765,
+      "provisions": 3.804088722137962,
+      "other_pretax_losses": 0.0,
+      "pretax_income": 12.929920737681616,
+      "tax": 3.232480184420404,
+      "distributions": 0.0,
+      "retained_income": 9.697440553261211,
+      "aoci_change": 0.0,
+      "regulatory_deductions": 0.0,
+      "ending_cet1": 331.2799636953551,
+      "rwa": 1981.692,
+      "cet1_ratio": 0.1671702583930071,
+      "headroom": 0.0671702583930071,
+      "card_nco": 3.275660360336171,
+      "consumer_ex_card_nco": 0.2868091125840584,
+      "wholesale_nco": 0.2416192492177328
+    },
+    {
+      "period": "2027Q1",
+      "opening_cet1": 331.2799636953551,
+      "ppnr": 16.656640099402352,
+      "net_charge_offs": 3.2296918486508264,
+      "ending_allowance": 25.765,
+      "provisions": 3.229691848650827,
+      "other_pretax_losses": 0.0,
+      "pretax_income": 13.426948250751526,
+      "tax": 3.3567370626878814,
+      "distributions": 0.0,
+      "retained_income": 10.070211188063643,
+      "aoci_change": 0.0,
+      "regulatory_deductions": 0.0,
+      "ending_cet1": 341.3501748834188,
+      "rwa": 1981.692,
+      "cet1_ratio": 0.172251881161865,
+      "headroom": 0.072251881161865,
+      "card_nco": 2.7021189271756647,
+      "consumer_ex_card_nco": 0.2858342839334911,
+      "wholesale_nco": 0.2417386375416704
+    },
+    {
+      "period": "2027Q2",
+      "opening_cet1": 341.3501748834188,
+      "ppnr": 16.69792724087681,
+      "net_charge_offs": 3.2536655489153223,
+      "ending_allowance": 25.765,
+      "provisions": 3.253665548915322,
+      "other_pretax_losses": 0.0,
+      "pretax_income": 13.444261691961486,
+      "tax": 3.361065422990372,
+      "distributions": 0.0,
+      "retained_income": 10.083196268971117,
+      "aoci_change": 0.0,
+      "regulatory_deductions": 0.0,
+      "ending_cet1": 351.43337115238984,
+      "rwa": 1981.692,
+      "cet1_ratio": 0.1773400564529653,
+      "headroom": 0.0773400564529653,
+      "card_nco": 2.7251835228531296,
+      "consumer_ex_card_nco": 0.2855111920823154,
+      "wholesale_nco": 0.2429708339798773
+    },
+    {
+      "period": "2027Q3",
+      "opening_cet1": 351.43337115238984,
+      "ppnr": 16.75220566257073,
+      "net_charge_offs": 3.243660156124,
+      "ending_allowance": 25.765,
+      "provisions": 3.243660156124001,
+      "other_pretax_losses": 0.0,
+      "pretax_income": 13.50854550644673,
+      "tax": 3.3771363766116824,
+      "distributions": 0.0,
+      "retained_income": 10.131409129835047,
+      "aoci_change": 0.0,
+      "regulatory_deductions": 0.0,
+      "ending_cet1": 361.5647802822249,
+      "rwa": 1981.692,
+      "cet1_ratio": 0.1824525608834394,
+      "headroom": 0.0824525608834394,
+      "card_nco": 2.7193505045389617,
+      "consumer_ex_card_nco": 0.2821335926295596,
+      "wholesale_nco": 0.2421760589554787
+    },
+    {
+      "period": "2027Q4",
+      "opening_cet1": 361.5647802822249,
+      "ppnr": 16.872018816741946,
+      "net_charge_offs": 3.2491633377389517,
+      "ending_allowance": 25.765,
+      "provisions": 3.2491633377389526,
+      "other_pretax_losses": 0.0,
+      "pretax_income": 13.622855479002991,
+      "tax": 3.4057138697507483,
+      "distributions": 0.0,
+      "retained_income": 10.217141609252243,
+      "aoci_change": 0.0,
+      "regulatory_deductions": 0.0,
+      "ending_cet1": 371.7819218914771,
+      "rwa": 1981.692,
+      "cet1_ratio": 0.1876083275763726,
+      "headroom": 0.0876083275763726,
+      "card_nco": 2.7283323880352275,
+      "consumer_ex_card_nco": 0.2794392460973964,
+      "wholesale_nco": 0.2413917036063276
+    },
+    {
+      "period": "2028Q1",
+      "opening_cet1": 371.7819218914771,
+      "ppnr": 17.004244934724678,
+      "net_charge_offs": 3.075350668804665,
+      "ending_allowance": 25.765,
+      "provisions": 3.0753506688046635,
+      "other_pretax_losses": 0.0,
+      "pretax_income": 13.928894265920016,
+      "tax": 3.482223566480004,
+      "distributions": 0.0,
+      "retained_income": 10.446670699440013,
+      "aoci_change": 0.0,
+      "regulatory_deductions": 0.0,
+      "ending_cet1": 382.2285925909171,
+      "rwa": 1981.692,
+      "cet1_ratio": 0.192879919074668,
+      "headroom": 0.092879919074668,
+      "card_nco": 2.720390920513165,
+      "consumer_ex_card_nco": 0.1968590652443597,
+      "wholesale_nco": 0.1581006830471405
+    }
+  ],
+  "sensitivities": [
+    {
+      "distributions": 0.0,
+      "rwa_growth": 0.0,
+      "reserve_quarters": 1,
+      "minimum_cet1_ratio": 0.1516534094379021
+    },
+    {
+      "distributions": 0.0,
+      "rwa_growth": 0.0,
+      "reserve_quarters": 4,
+      "minimum_cet1_ratio": 0.1516534094379021
+    },
+    {
+      "distributions": 0.0,
+      "rwa_growth": 0.01,
+      "reserve_quarters": 1,
+      "minimum_cet1_ratio": 0.1501518905325763
+    },
+    {
+      "distributions": 0.0,
+      "rwa_growth": 0.01,
+      "reserve_quarters": 4,
+      "minimum_cet1_ratio": 0.1501518905325763
+    },
+    {
+      "distributions": 3.0,
+      "rwa_growth": 0.0,
+      "reserve_quarters": 1,
+      "minimum_cet1_ratio": 0.1501395515830992
+    },
+    {
+      "distributions": 3.0,
+      "rwa_growth": 0.0,
+      "reserve_quarters": 4,
+      "minimum_cet1_ratio": 0.1501395515830992
+    },
+    {
+      "distributions": 3.0,
+      "rwa_growth": 0.01,
+      "reserve_quarters": 1,
+      "minimum_cet1_ratio": 0.1486530213694052
+    },
+    {
+      "distributions": 3.0,
+      "rwa_growth": 0.01,
+      "reserve_quarters": 4,
+      "minimum_cet1_ratio": 0.1486530213694052
+    },
+    {
+      "distributions": 6.0,
+      "rwa_growth": 0.0,
+      "reserve_quarters": 1,
+      "minimum_cet1_ratio": 0.1486256937282963
+    },
+    {
+      "distributions": 6.0,
+      "rwa_growth": 0.0,
+      "reserve_quarters": 4,
+      "minimum_cet1_ratio": 0.1486256937282963
+    },
+    {
+      "distributions": 6.0,
+      "rwa_growth": 0.01,
+      "reserve_quarters": 1,
+      "minimum_cet1_ratio": 0.147154152206234
+    },
+    {
+      "distributions": 6.0,
+      "rwa_growth": 0.01,
+      "reserve_quarters": 4,
+      "minimum_cet1_ratio": 0.147154152206234
+    }
+  ],
+  "fed": {
+    "common_equity_tier1_actual_rat": 14.6,
+    "common_equity_tier1_min_rat": 12.6,
+    "common_equity_tier1_end_rat": 15.0,
+    "loss_total_loan_amt": 96.9,
+    "revenue_preprovision_net_amt": 118.6,
+    "provision_amt": 95.0,
+    "loss_securities_amt": 1.3,
+    "loss_trading_counterparty_amt": 8.9,
+    "loss_other_amt": 13.6,
+    "income_pretax_net_amt": -0.3
+  },
+  "pretax_gap_decomposition": [
+    {
+      "component": "PPNR difference",
+      "amount": 34.875239204534665
+    },
+    {
+      "component": "Provision difference",
+      "amount": 66.53755091668816
+    },
+    {
+      "component": "Securities loss omitted",
+      "amount": 1.3
+    },
+    {
+      "component": "Trading/counterparty loss omitted",
+      "amount": 8.9
+    },
+    {
+      "component": "Other losses omitted",
+      "amount": 13.6
+    }
+  ],
+  "comparisons": {
+    "nco_below_fed_pct": 70.62698753012195,
+    "ppnr_above_fed_pct": 29.405766614278804,
+    "adverse_vs_baseline_terminal_pp": -0.778182734811633,
+    "adverse_vs_baseline_minimum_bps": -0.8508590061076404
+  }
+}

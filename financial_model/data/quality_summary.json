@@ -1,0 +1,20 @@
+{
+  "bank_quarters": 50,
+  "bank_start": "2014Q1",
+  "bank_end": "2026Q2",
+  "bank_missing_quarters": [],
+  "macro_quarters": 87,
+  "duplicate_bank_keys": 0,
+  "joined_quarters": 50,
+  "extraction_issues": 0,
+  "reconciliation_failures": {
+    "cet1_ratio_error_bps": [],
+    "revenue_reconciliation_usd_bn": [],
+    "pretax_reconciliation_usd_bn": [],
+    "loan_allowance_reconciliation_usd_bn": [],
+    "retained_portfolio_sum_error_usd_bn": []
+  },
+  "overlapping_vintage_differences": 41,
+  "maximum_cet1_rounding_error_bps": 4.98223373548573,
+  "calibration_ready": false
+}

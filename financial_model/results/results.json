@@ -1,0 +1,268 @@
+{
+  "assumptions": {
+    "threshold": 0.1,
+    "tax_rate": 0.25,
+    "distributions": 0.0,
+    "rwa_growth": 0.0,
+    "reserve_quarters": 4,
+    "other_loss": 0.0,
+    "max_severity": 4.0
+  },
+  "validation": [
+    {
+      "target": "card",
+      "lag": 2,
+      "alpha": 0.1,
+      "cv_rmse": 0.006468790828255176,
+      "holdout_rmse": 0.005379384285041388,
+      "mean_holdout_rmse": 0.007571492587330463,
+      "beats_mean": true,
+      "train_n": 40,
+      "holdout_n": 8
+    },
+    {
+      "target": "consumer_ex_card",
+      "lag": 0,
+      "alpha": 100.0,
+      "cv_rmse": 0.0015648662938168557,
+      "holdout_rmse": 0.00042484090500033043,
+      "mean_holdout_rmse": 0.00031443401533549014,
+      "beats_mean": false,
+      "train_n": 40,
+      "holdout_n": 8
+    },
+    {
+      "target": "wholesale",
+      "lag": 0,
+      "alpha": 100.0,
+      "cv_rmse": 0.0008148343440585929,
+      "holdout_rmse": 0.0014309244142221636,
+      "mean_holdout_rmse": 0.001357672640955838,
+      "beats_mean": false,
+      "train_n": 40,
+      "holdout_n": 8
+    },
+    {
+      "target": "ppnr",
+      "lag": 1,
+      "alpha": 100.0,
+      "cv_rmse": 0.0022355611544285802,
+      "holdout_rmse": 0.004374095014468331,
+      "mean_holdout_rmse": 0.004400077318643032,
+      "beats_mean": true,
+      "train_n": 40,
+      "holdout_n": 8
+    }
+  ],
+  "scenarios": {
+    "baseline": {
+      "minimum_cet1_ratio": 0.15173849533851289,
+      "minimum_period": "2026Q1",
+      "threshold": 0.1,
+      "breached": false,
+      "total_nco": 20.008148806593244,
+      "total_ppnr": 165.5825189293405,
+      "starting_ratio": 0.14556702050570927,
+      "diagnostics": {
+        "card": {
+          "extrapolated_quarters": 0,
+          "clipped_quarters": 0
+        },
+        "consumer_ex_card": {
+          "extrapolated_quarters": 0,
+          "clipped_quarters": 0
+        },
+        "wholesale": {
+          "extrapolated_quarters": 0,
+          "clipped_quarters": 0
+        },
+        "ppnr": {
+          "extrapolated_quarters": 0,
+          "clipped_quarters": 0
+        }
+      }
+    },
+    "adverse": {
+      "minimum_cet1_ratio": 0.15165340943790212,
+      "minimum_period": "2026Q1",
+      "threshold": 0.1,
+      "breached": false,
+      "total_nco": 28.462449083311842,
+      "total_ppnr": 153.47523920453466,
+      "starting_ratio": 0.14556702050570927,
+      "diagnostics": {
+        "card": {
+          "extrapolated_quarters": 10,
+          "clipped_quarters": 0
+        },
+        "consumer_ex_card": {
+          "extrapolated_quarters": 10,
+          "clipped_quarters": 0
+        },
+        "wholesale": {
+          "extrapolated_quarters": 10,
+          "clipped_quarters": 0
+        },
+        "ppnr": {
+          "extrapolated_quarters": 10,
+          "clipped_quarters": 0
+        }
+      }
+    },
+    "double_adverse": {
+      "minimum_cet1_ratio": 0.15157289337589766,
+      "minimum_period": "2026Q1",
+      "threshold": 0.1,
+      "breached": false,
+      "total_nco": 36.50073908445386,
+      "total_ppnr": 141.36795947972882,
+      "starting_ratio": 0.14556702050570927,
+      "diagnostics": {
+        "card": {
+          "extrapolated_quarters": 11,
+          "clipped_quarters": 0
+        },
+        "consumer_ex_card": {
+          "extrapolated_quarters": 12,
+          "clipped_quarters": 0
+        },
+        "wholesale": {
+          "extrapolated_quarters": 12,
+          "clipped_quarters": 0
+        },
+        "ppnr": {
+          "extrapolated_quarters": 12,
+          "clipped_quarters": 0
+        }
+      }
+    }
+  },
+  "reverse_search": {
+    "scalar": {
+      "status": "no_breach_in_bounds",
+      "severity": null
+    },
+    "multivariate": {
+      "status": "no_feasible_solution_found",
+      "attempts": [
+        {
+          "seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "converged": false,
+          "feasible": false,
+          "message": "Positive directional derivative for linesearch"
+        },
+        {
+          "seed": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "converged": false,
+          "feasible": false,
+          "message": "Positive directional derivative for linesearch"
+        },
+        {
+          "seed": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "converged": false,
+          "feasible": false,
+          "message": "Positive directional derivative for linesearch"
+        },
+        {
+          "seed": [
+            4.0,
+            0.0,
+            0.0
+          ],
+          "converged": false,
+          "feasible": false,
+          "message": "Positive directional derivative for linesearch"
+        },
+        {
+          "seed": [
+            0.0,
+            4.0,
+            0.0
+          ],
+          "converged": false,
+          "feasible": false,
+          "message": "Positive directional derivative for linesearch"
+        },
+        {
+          "seed": [
+            0.0,
+            0.0,
+            4.0
+          ],
+          "converged": false,
+          "feasible": false,
+          "message": "Positive directional derivative for linesearch"
+        }
+      ],
+      "caveat": "Local bounded search; neither global optimality nor infeasibility is proved."
+    },
+    "covariance": {
+      "features": [
+        "unemployment rise pp",
+        "house price log decline percent",
+        "BBB spread rise pp"
+      ],
+      "windows": 75,
+      "horizon": 9,
+      "center": [
+        1.7973333333333334,
+        4.161620946038218,
+        1.032
+      ],
+      "scales": [
+        3.1065939905662314,
+        8.394603335118031,
+        1.253173039395065
+      ],
+      "regularized_standardized_covariance": [
+        [
+          1.0108108108108111,
+          0.17602698910272493,
+          0.32341739747810944
+        ],
+        [
+          0.17602698910272493,
+          1.0108108108108138,
+          0.7051755502436391
+        ],
+        [
+          0.32341739747810944,
+          0.7051755502436391,
+          1.0108108108108105
+        ]
+      ],
+      "caveat": "Overlapping revised-data historical windows; distance is not a probability or return period."
+    }
+  },
+  "fed_comparison": {
+    "status": "context_only_not_like_for_like_validation",
+    "fed_minimum": 0.126,
+    "model_minimum": 0.15165340943790212,
+    "gap_percentage_points": 2.565340943790212,
+    "fed_start": 0.146,
+    "model_start": 0.14556702050570927,
+    "fed_total_loan_losses": 96.9,
+    "model_total_loan_losses": 28.462449083311842,
+    "fed_ppnr": 118.6,
+    "model_ppnr": 153.47523920453466
+  },
+  "input_hashes": {
+    "model_fed_aligned_quarterly.csv": "10a1380f7d47aaea53d7a2565b935468a0c88163476f376c134047f439966a1b",
+    "fed_macro_historical.csv": "641573c177d2825a1e3b8e05dd5c01b18ff36f71a8e2008bbbbd47f5c3183fe5",
+    "fed_macro_baseline.csv": "e132a682a0c8d4bd2874e8f59ab1fea399b4f360b722eba65341e30a95ecf872",
+    "fed_macro_adverse.csv": "d11eb28ebad595fa0158c425c530d8ee8c486b8600a3a976482a4270838ceb32",
+    "fed_jpm_validation_targets.csv": "f20e50d7351ebdc2372014f534c4c4ca1fb1e32bea5ec9af51b2265a3b9a501c"
+  }
+}

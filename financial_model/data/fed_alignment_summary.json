@@ -1,0 +1,15 @@
+{
+  "matched_quarters": 48,
+  "start": "2014Q1",
+  "end": "2025Q4",
+  "complete_nine_macro_quarters": 48,
+  "historical_macro_quarters": 84,
+  "scenario_quarters": 13,
+  "jpm_validation_rows": 22,
+  "scenario_names": [
+    "Supervisory Adverse",
+    "Supervisory Alternative Severe",
+    "Supervisory Severely Adverse"
+  ],
+  "caveat": "Latest-vintage JPM disclosures paired with 2026-release Fed history; not point-in-time backtesting data"
+}

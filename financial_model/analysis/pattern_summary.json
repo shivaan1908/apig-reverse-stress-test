@@ -1,0 +1,78 @@
+{
+  "training_period": "2014Q1-2023Q4",
+  "holdout_period": "2024Q1-2025Q4",
+  "candidates_per_target": 36,
+  "selected_models": [
+    {
+      "target": "card_nco_rate_annualized_decimal",
+      "feature": "hpi_growth_qoq_decimal_lag3",
+      "cv_quarters": 20,
+      "cv_rmse": 0.00535073060786565,
+      "mean_benchmark_cv_rmse": 0.007896641940676375,
+      "intercept": 0.032493840961790706,
+      "slope": -0.3770575677708802,
+      "train_n": 40,
+      "holdout_n": 8,
+      "holdout_rmse": 0.005257800708444451,
+      "mean_benchmark_holdout_rmse": 0.007571492587330463,
+      "beats_mean_holdout": true,
+      "negative_holdout_predictions": 0,
+      "feature_outside_training_range": 0
+    },
+    {
+      "target": "wholesale_nco_rate_annualized_decimal",
+      "feature": "term_spread_pp_lag3",
+      "cv_quarters": 20,
+      "cv_rmse": 0.000624084851094124,
+      "mean_benchmark_cv_rmse": 0.000856370272421913,
+      "intercept": 0.0012608347649848387,
+      "slope": -0.0004959663053890795,
+      "train_n": 40,
+      "holdout_n": 8,
+      "holdout_rmse": 0.0010237314459013542,
+      "mean_benchmark_holdout_rmse": 0.001357672640955838,
+      "beats_mean_holdout": true,
+      "negative_holdout_predictions": 0,
+      "feature_outside_training_range": 4
+    },
+    {
+      "target": "consumer_ex_card_nco_rate_annualized_decimal",
+      "feature": "term_spread_pp_lag3",
+      "cv_quarters": 20,
+      "cv_rmse": 0.0012264259869875919,
+      "mean_benchmark_cv_rmse": 0.0015012713849790235,
+      "intercept": 0.00047957026703929564,
+      "slope": 0.0009965957042537823,
+      "train_n": 40,
+      "holdout_n": 8,
+      "holdout_rmse": 0.0020024745417418365,
+      "mean_benchmark_holdout_rmse": 0.00031443401533549014,
+      "beats_mean_holdout": false,
+      "negative_holdout_predictions": 6,
+      "feature_outside_training_range": 4
+    },
+    {
+      "target": "ppnr_gaap_proxy_usd_bn",
+      "feature": "term_spread_pp_lag0",
+      "cv_quarters": 20,
+      "cv_rmse": 1.9868128022081262,
+      "mean_benchmark_cv_rmse": 3.890613914024863,
+      "intercept": 14.359917403252057,
+      "slope": -2.391083436892863,
+      "train_n": 40,
+      "holdout_n": 8,
+      "holdout_rmse": 7.178963467243768,
+      "mean_benchmark_holdout_rmse": 10.009147035992877,
+      "beats_mean_holdout": true,
+      "negative_holdout_predictions": 0,
+      "feature_outside_training_range": 0
+    }
+  ],
+  "caveats": [
+    "Latest source vintages, not point-in-time data",
+    "Same-quarter macro values are not necessarily available when predicting a quarter",
+    "COVID, CECL, acquisitions and exceptional income remain unadjusted",
+    "Only one held-out eight-quarter period; no causal inference",
+    "Unconstrained equations are diagnostic only; never feed directly to stress engine"
+  ]
+}

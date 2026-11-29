@@ -1,0 +1,55 @@
+check,passed,max_absolute_error
+Portfolio loan balances sum to retained loans,True,2.2737367544323206e-13
+baseline: independent ppnr,True,3.552713678800501e-15
+baseline: independent net_charge_offs,True,4.440892098500626e-16
+baseline: independent ending_allowance,True,0.0
+baseline: independent provisions,True,4.440892098500626e-16
+baseline: independent tax,True,0.0
+baseline: independent ending_cet1,True,1.1368683772161603e-13
+baseline: independent cet1_ratio,True,1.1102230246251565e-16
+baseline: summary minimum,True,0.0
+adverse: independent ppnr,True,0.0
+adverse: independent net_charge_offs,True,8.881784197001252e-16
+adverse: independent ending_allowance,True,0.0
+adverse: independent provisions,True,4.440892098500626e-16
+adverse: independent tax,True,4.440892098500626e-16
+adverse: independent ending_cet1,True,1.1368683772161603e-13
+adverse: independent cet1_ratio,True,5.551115123125783e-17
+adverse: summary minimum,True,0.0
+double_adverse: independent ppnr,True,1.7763568394002505e-15
+double_adverse: independent net_charge_offs,True,8.881784197001252e-16
+double_adverse: independent ending_allowance,True,0.0
+double_adverse: independent provisions,True,4.440892098500626e-16
+double_adverse: independent tax,True,4.440892098500626e-16
+double_adverse: independent ending_cet1,True,1.1368683772161603e-13
+double_adverse: independent cet1_ratio,True,1.1102230246251565e-16
+double_adverse: summary minimum,True,0.0
+card: independently predicted holdout,True,6.938893903907228e-17
+card: actual holdout,True,0.0
+card: holdout RMSE,True,0.0
+card: mean benchmark,True,0.0
+consumer_ex_card: independently predicted holdout,True,9.86623976961809e-17
+consumer_ex_card: actual holdout,True,0.0
+consumer_ex_card: holdout RMSE,True,0.0
+consumer_ex_card: mean benchmark,True,0.0
+wholesale: independently predicted holdout,True,6.537739100087592e-17
+wholesale: actual holdout,True,0.0
+wholesale: holdout RMSE,True,0.0
+wholesale: mean benchmark,True,0.0
+ppnr: independently predicted holdout,True,9.540979117872439e-17
+ppnr: actual holdout,True,9.71445146547012e-17
+ppnr: holdout RMSE,True,0.0
+ppnr: mean benchmark,True,0.0
+Fed pretax comparison reconciles within published rounding,True,0.09999999999999432
+Sensitivity 0: independently recomputed minimum,True,2.7755575615628914e-17
+Sensitivity 1: independently recomputed minimum,True,2.7755575615628914e-17
+Sensitivity 2: independently recomputed minimum,True,5.551115123125783e-17
+Sensitivity 3: independently recomputed minimum,True,5.551115123125783e-17
+Sensitivity 4: independently recomputed minimum,True,5.551115123125783e-17
+Sensitivity 5: independently recomputed minimum,True,5.551115123125783e-17
+Sensitivity 6: independently recomputed minimum,True,0.0
+Sensitivity 7: independently recomputed minimum,True,0.0
+Sensitivity 8: independently recomputed minimum,True,8.326672684688674e-17
+Sensitivity 9: independently recomputed minimum,True,8.326672684688674e-17
+Sensitivity 10: independently recomputed minimum,True,2.7755575615628914e-17
+Sensitivity 11: independently recomputed minimum,True,2.7755575615628914e-17

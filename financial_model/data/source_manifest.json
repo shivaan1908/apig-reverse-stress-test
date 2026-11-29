@@ -1,0 +1,245 @@
+{
+  "sources": [
+    {
+      "file": "jpm_earnings_index.html",
+      "url": "https://www.jpmorganchase.com/ir/quarterly-earnings",
+      "bytes": 109589,
+      "sha256": "8c543964a33490d9d6337b7d620fc9d4ffcfd3bcd34452e0b126175e7a0d4f95",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.936252+00:00"
+    },
+    {
+      "file": "jpm_2020_4th-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2020/4th-quarter/64d9321a-23db-401f-89de-a259ac985044.pdf",
+      "bytes": 464988,
+      "sha256": "44a0efef15f5b1aabe89b1a993c37fb75a9d80710500a1b594eed3e5743de5c0",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.942351+00:00"
+    },
+    {
+      "file": "jpm_2025_4th-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2025/4th-quarter/ff69a4a4-ab52-4a38-b82a-f153ba695e41.pdf",
+      "bytes": 235100,
+      "sha256": "0dc46b01df3b4c0082337ba219d7bc697f70c7fbfc8ba6c486632ca8f4c54835",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.942351+00:00"
+    },
+    {
+      "file": "jpm_2024_4th-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2024/4th-quarter/42092156-03a0-428c-9692-d7e844b063a1.pdf",
+      "bytes": 236439,
+      "sha256": "558f95e0671f4a6925caebb9b8260636043f8666454234b8fd5b92f93c1cb4eb",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.942351+00:00"
+    },
+    {
+      "file": "jpm_2023_4th-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2023/4th-quarter/16d9371e-30e9-4898-abf6-d1f7c86fd311.pdf",
+      "bytes": 236632,
+      "sha256": "d702024d54a85961fb7dfb3c80b597b485d0e6ffc660de9f2037d9205971435c",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.943477+00:00"
+    },
+    {
+      "file": "jpm_2022_4th-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2022/4th-quarter/c26bc548-2a18-4e7c-b579-3323c59e73f1.pdf",
+      "bytes": 545586,
+      "sha256": "568ba03c254a69eb650f7c987f77de9ce09ba68eb3c18cf694975ca6196cc2c3",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.946156+00:00"
+    },
+    {
+      "file": "jpm_2021_4th-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2021/4th-quarter/9f63e8ea-7af5-4808-8584-b012426b546c.pdf",
+      "bytes": 526001,
+      "sha256": "ca3587805219206775c9a9908a0b782184c23e225ffb961cf8a9c7a9c26865f1",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.945400+00:00"
+    },
+    {
+      "file": "jpm_2014_4th-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2014/4th-quarter/4q14-earnings-supplement.pdf",
+      "bytes": 2327625,
+      "sha256": "0eda4279062aa2194f2233da7e6dbe2a05aa2a9455285a7d9df0f58603965cb4",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.948408+00:00"
+    },
+    {
+      "file": "jpm_2015_4th-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2015/4th-quarter/4q15-earnings-supplement.pdf",
+      "bytes": 531407,
+      "sha256": "741b1ac0a8807665f8c2db57284794f1e892a648206ae90ebe612cd2967b3789",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.946156+00:00"
+    },
+    {
+      "file": "jpm_2016_4th-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2016/4th-quarter/4q16-earnings-supplement.pdf",
+      "bytes": 1643956,
+      "sha256": "e05b1c805557df36e04ee3965b2ba2bb85edd45bf5532daec0aeed15781fd8d4",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.949293+00:00"
+    },
+    {
+      "file": "jpm_2017_4th-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2017/4th-quarter/4q17-earnings-supplement.pdf",
+      "bytes": 1672930,
+      "sha256": "902f150fa33e94c0fb07559e33057202c66e959713ed754326e828d9739b999c",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.949293+00:00"
+    },
+    {
+      "file": "jpm_2018_4th-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2018/4th-quarter/4q18-earnings-supplement.pdf",
+      "bytes": 693011,
+      "sha256": "4df8ba9f64824a1341ac64cc71f4441ddecc14dae8a3a419d8a849b0dd055d75",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.947657+00:00"
+    },
+    {
+      "file": "jpm_2019_4th-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2019/4th-quarter/4q19-earnings-supplement.pdf",
+      "bytes": 641232,
+      "sha256": "f08b3cb18eb0aebdaf8c238d83e76198cfab4abd8080bef32629bd4740877daa",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.951067+00:00"
+    },
+    {
+      "file": "jpm_2026_2nd-quarter_supplement.pdf",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/2nd-quarter/c9c097af-34e9-4aae-92d2-909a2ab7c083.pdf",
+      "bytes": 537273,
+      "sha256": "1cfded5212f39427c0341a9687e523fb9ae2b38cf8a86a2dfc6162a45528ea60",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.950311+00:00"
+    },
+    {
+      "file": "fred_UNRATE.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2005-01-01&coed=2026-10-11",
+      "bytes": 3941,
+      "sha256": "6912c7d002529d2ffb1412b81353376218df926012169c2970a821f0f21dbe44",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.951067+00:00"
+    },
+    {
+      "file": "fred_GDPC1.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1&cosd=2005-01-01&coed=2026-10-11",
+      "bytes": 1829,
+      "sha256": "88c8994bffbda8901ca0e0c5fcfb7efbf1487dcf42e294b1bd47898dd39af973",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.951067+00:00"
+    },
+    {
+      "file": "fred_USSTHPI.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USSTHPI&cosd=2005-01-01&coed=2026-10-11",
+      "bytes": 1573,
+      "sha256": "94a59e803c681900abf9c18dee116046503a154161b7ebfe840f32f16c406218",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.952053+00:00"
+    },
+    {
+      "file": "fred_FEDFUNDS.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS&cosd=2005-01-01&coed=2026-10-11",
+      "bytes": 4202,
+      "sha256": "292d3a6ce39596e9f90635c03120dcfb7c3e8768672a50348cd7966ddafa18e2",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.952053+00:00"
+    },
+    {
+      "file": "fred_DGS10.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2005-01-01&coed=2026-10-11",
+      "bytes": 89959,
+      "sha256": "ca4fa9c11737ae1804d678bd3e1063262087dbc168401bc118e9a7c0311813ea",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.952053+00:00"
+    },
+    {
+      "file": "fred_DGS2.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2005-01-01&coed=2026-10-11",
+      "bytes": 89958,
+      "sha256": "9b473174132fb1b9b8523ca6b25c70549be4b329ed12102746673e1f1ca7456f",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.953058+00:00"
+    },
+    {
+      "file": "fred_BAMLC0A4CBBB.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A4CBBB&cosd=2005-01-01&coed=2026-10-11",
+      "bytes": 12702,
+      "sha256": "fa81954205d7a6969b640903cce9a3095eeb6dda91d058048730d9594a901ccd",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.955109+00:00"
+    },
+    {
+      "file": "fred_VIXCLS.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2005-01-01&coed=2026-10-11",
+      "bytes": 95654,
+      "sha256": "d4251c1d114fcce8a30ee1890fbaf043ab9c75d8657f731ea7987f92bb1fd7a2",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.955859+00:00"
+    },
+    {
+      "file": "fred_SP500.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2005-01-01&coed=2026-10-11",
+      "bytes": 48941,
+      "sha256": "1e46a3007dc7cdd666c38175c3d1e3cbaf9fa0d5c0124a1a7f60abdee360a4a8",
+      "status": "cached",
+      "retrieved_at_utc": "2026-10-11T08:22:57.957359+00:00"
+    },
+    {
+      "file": "fred_BOGZ1FL075035503Q.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOGZ1FL075035503Q&cosd=2005-01-01&coed=2026-10-11",
+      "bytes": 1583,
+      "sha256": "75fff681840d8a9f0af09fa8542cec4ac6e6da50645eb063834f990dff981e44",
+      "status": "downloaded",
+      "retrieved_at_utc": "2026-10-11T08:22:58.765524+00:00"
+    },
+    {
+      "file": "fed_2026_historic_domestic.csv",
+      "url": "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Historic_Domestic.csv",
+      "bytes": 16936,
+      "sha256": "6d08aadcf82d65dcf36b856792040b82ceceef79a46ff0239afd41e0c4e7f653",
+      "status": "downloaded",
+      "retrieved_at_utc": "2026-10-11T08:22:58.467340+00:00"
+    },
+    {
+      "file": "fed_2026_adverse_domestic.csv",
+      "url": "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Supervisory_Severely_Adverse_Domestic.csv",
+      "bytes": 1824,
+      "sha256": "45c2859ae7246c071b69df8623854751f0629b04393957e14fe28bc33c04ebbb",
+      "status": "downloaded",
+      "retrieved_at_utc": "2026-10-11T08:22:58.480560+00:00"
+    },
+    {
+      "file": "fed_2026_baseline_domestic.csv",
+      "url": "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Supervisory_Baseline_Domestic.csv",
+      "bytes": 1692,
+      "sha256": "76e236695be2c8372890078acf8c01273ba5198a19afb5037045a963737c1bcc",
+      "status": "downloaded",
+      "retrieved_at_utc": "2026-10-11T08:22:58.452410+00:00"
+    },
+    {
+      "file": "fed_results_2013_2026.csv",
+      "url": "https://www.federalreserve.gov/supervisionreg/files/public_results_DFAST_2026.csv",
+      "bytes": 189591,
+      "sha256": "320f742b7ac6098af612bd0c3bbb42815663eea9a05c46c8190f86f57569059d",
+      "status": "downloaded",
+      "retrieved_at_utc": "2026-10-11T08:22:58.885419+00:00"
+    },
+    {
+      "file": "fed_2026_nine_quarter_paths.csv",
+      "url": "https://www.federalreserve.gov/supervisionreg/files/2026_Detailed_Nine_Quarter_Paths.csv",
+      "bytes": 5619,
+      "sha256": "c097b44932a2cb7e86aaa802734309ef43511e4884371391a9402f0339a155ed",
+      "status": "downloaded",
+      "retrieved_at_utc": "2026-10-11T08:22:58.758566+00:00"
+    },
+    {
+      "file": "fed_domestic_definitions.pdf",
+      "url": "https://www.federalreserve.gov/supervisionreg/files/domestic-data-definitions-2025.pdf",
+      "bytes": 127283,
+      "sha256": "2b42750132928759911ae66fffbc161e1f28a776fdc332afeca4f1eb54dbc681",
+      "status": "downloaded",
+      "retrieved_at_utc": "2026-10-11T08:22:58.860543+00:00"
+    }
+  ],
+  "failures": []
+}

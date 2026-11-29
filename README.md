@@ -82,7 +82,3 @@ python financial_model/prepare_data.py
 ```
 
 Acquisition requires internet access and depends on source availability. Revised downloads can change the snapshot and results. See [DATA_GUIDE.md](financial_model/DATA_GUIDE.md) for definitions and remaining validation work. Third-party data retain their source terms; no third-party ownership is claimed.
-
-## GitHub upload
-
-See [UPLOAD.md](UPLOAD.md) for publishing this folder under `shivaan1908/apig-reverse-stress-test`.
